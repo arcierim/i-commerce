@@ -1,0 +1,99 @@
+.restaurant-page {
+  padding: 1.5rem 2rem;
+}
+
+.restaurant-page__title {
+  margin: 0 0 0.3rem;
+  font-size: 2rem;
+}
+
+.restaurant-page__subtitle {
+  margin: 0 0 1rem;
+  color: #6b7280;
+  font-size: 0.95rem;
+}
+
+.restaurant-page__error {
+  color: #b91c1c;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 1rem;
+}
+
+.menu-card {
+  background: #ffffff;
+  border-radius: 0.9rem;
+  padding: 0.9rem 1rem;
+  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.12);
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.menu-card__name {
+  margin: 0;
+  font-size: 1rem;
+  color: #111827;
+}
+
+.menu-card__price {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #374151;
+}
+
+.menu-card__button {
+  margin-top: 0.4rem;
+  align-self: flex-start;
+  border: none;
+  border-radius: 999px;
+  padding: 0.35rem 0.8rem;
+  font-size: 0.85rem;
+  background: #2563eb;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.menu-card__button:hover {
+  background: #1d4ed8;
+}
+.back-button {
+  background: transparent;
+  border: none;
+  color: #2563eb;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-bottom: 0.8rem;
+}
+
+.back-button:hover {
+  text-decoration: underline;
+}
+
+.added-prompt {
+  position: fixed;
+  top: 32px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #3a6cf6;
+  color: #fff;
+  padding: 0.8em 1.6em;
+  border-radius: 10px;
+  font-size: 1.1em;
+  font-weight: 500;
+  box-shadow: 0 2px 12px rgba(10,23,51,0.18);
+  z-index: 3000;
+  animation: fadeInOut 5s;
+}
+
+@keyframes fadeInOut {
+  0% { opacity: 0; }
+  10% { opacity: 1; }
+  90% { opacity: 1; }
+  100% { opacity: 0; }
+}
